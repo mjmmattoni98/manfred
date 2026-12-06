@@ -49,12 +49,28 @@
             "startDate": "2025-10-01",
             "challenges": [
               {
-                "description": "- Diseñé soluciones full-stack de IA con Next.js y Node.js, e integré Python (con FastAPI) y LangChain para la lógica de negocio y flujos de agentes.\n\n- Diseñé e implementé un pipeline de CI/CD con despliegues de previsualización automatizados en Dokploy para agilizar las pruebas de QA y el testeo aislado de funcionalidades.\n\n- Integración de prácticas de desarrollo nativas de IA con Cursor y CodeRabbit para agilizar la revisión de código y acelerar el desarrollo."
+                "description": "- Desarrollé flujos de agentes con LangChain y LangGraph en Python y los integré mediante una API con FastAPI en una aplicación web con React.\n- Mejoré la recuperación de documentos en flujos RAG e incorporé la verificación de fuentes a la generación de informes.\n- Diseñé e implementé un pipeline de CI/CD con despliegues de previsualización automatizados en Dokploy para agilizar las pruebas de QA y el testeo aislado de funcionalidades.\n- Amplié las pruebas de evaluación de agentes para medir latencia, selección de herramientas y precisión de las fuentes que presenta el asistente."
               }
             ],
             "competences": [
               {
+                "name": "Docker",
+                "type": "technology"
+              },
+              {
                 "name": "Fastapi",
+                "type": "technology"
+              },
+              {
+                "name": "GitHub Actions",
+                "type": "technology"
+              },
+              {
+                "name": "Github",
+                "type": "technology"
+              },
+              {
+                "name": "Google Cloud",
                 "type": "technology"
               },
               {
@@ -66,15 +82,19 @@
                 "type": "technology"
               },
               {
-                "name": "NextJS",
-                "type": "technology"
-              },
-              {
                 "name": "NodeJS",
                 "type": "technology"
               },
               {
+                "name": "Ollama",
+                "type": "technology"
+              },
+              {
                 "name": "Python",
+                "type": "technology"
+              },
+              {
+                "name": "React",
                 "type": "technology"
               }
             ]
