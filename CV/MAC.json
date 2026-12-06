@@ -285,6 +285,12 @@
       },
       {
         "skill": {
+          "name": "Python",
+          "type": "technology"
+        }
+      },
+      {
+        "skill": {
           "name": "React",
           "type": "technology"
         }
@@ -457,7 +463,7 @@
         "type": "technology"
       },
       {
-        "name": "React",
+        "name": "Python",
         "type": "technology"
       },
       {
